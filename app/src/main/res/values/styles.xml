@@ -1,0 +1,32 @@
+<style name="CalcNumberButton">
+    <item name="android:layout_width">0dp</item>
+    <item name="android:layout_height">80dp</item>
+    <item name="android:layout_weight">1</item>
+    <item name="android:textSize">28sp</item>
+    <item name="android:background">#333333</item>
+    <item name="android:textColor">#FFFFFF</item>
+    <item name="android:layout_margin">4dp</item>
+    <item name="android:radius">40dp</item>
+</style>
+
+<style name="CalcOperatorButton">
+<item name="android:layout_width">0dp</item>
+<item name="android:layout_height">80dp</item>
+<item name="android:layout_weight">1</item>
+<item name="android:textSize">28sp</item>
+<item name="android:background">#FF9500</item>
+<item name="android:textColor">#FFFFFF</item>
+<item name="android:layout_margin">4dp</item>
+<item name="android:radius">40dp</item>
+</style>
+
+<style name="CalcFunctionButton">
+<item name="android:layout_width">0dp</item>
+<item name="android:layout_height">80dp</item>
+<item name="android:layout_weight">1</item>
+<item name="android:textSize">28sp</item>
+<item name="android:background">#A6A6A6</item>
+<item name="android:textColor">#000000</item>
+<item name="android:layout_margin">4dp</item>
+<item name="android:radius">40dp</item>
+</style>
